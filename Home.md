@@ -17,6 +17,6 @@ Now if you type m. the auto-completion will show what options are available; you
 
 * setPosition(): Set the absolute position of the monochromator stage [in units of stepper motor steps].
 
-* getPosition(): Returns the current absolute position of the Monochromator stage [in units of stepper motor steps].
+* getPosition(): Returns the current absolute position of the monochromator stage [in units of stepper motor steps].
 
 * getPMT(): Returns the detector photomultiplier tube (PMT) voltage.
