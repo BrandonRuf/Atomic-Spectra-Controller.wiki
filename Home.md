@@ -15,8 +15,8 @@ Now if you type m. the auto-completion will show what options are available; you
 
 * home(): Runs the stepper motor forward (increasing stage position) until it hits a fixed limit switch, then returns the stage to its previous position. When you create an instance of Monochromator_api() as above, this function is immediately called to prevent a "no knowledge" situation. 
 
-* setPosition(): Set the absolute position of the monochromator.
+* setPosition(): Set the absolute position of the monochromator stage [in units of stepper motor steps].
 
-* getPosition(): Returns the current absolute position of the Monochromator motor.
+* getPosition(): Returns the current absolute position of the Monochromator stage [in units of stepper motor steps].
 
 * getPMT(): Returns the detector photomultiplier tube (PMT) voltage.
