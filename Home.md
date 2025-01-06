@@ -13,7 +13,7 @@ m = Monochromator_api(port='COM4')
 ```
 Now if you type m. the auto-completion will show what options are available; you can read about how they work with the built-in help function, but here are some brief descriptions of the most important for this lab:
 
-* home(): Runs the stepper motor forward (increasing stage position) until it hits a fixed limit switch, then returns the stage to its previous position. The Arduino now knows the absolute position of the stage and all moves are referenced to this. When you create an instance of Monochromator_api() as above, this function is immediately called to prevent a "no knowledge" situation. 
+* home(): Runs the stepper motor forward (increasing stage position) until it hits a fixed limit switch, then returns the stage to its previous position. The Arduino now knows the absolute position of the stage relative to the limit switch location and all moves are referenced to this. When you create an instance of Monochromator_api() as above, this function is immediately called to prevent a "no knowledge" situation. 
 
 * setPosition(): Set the absolute position of the monochromator stage [in units of stepper motor steps].
 
